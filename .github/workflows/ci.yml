@@ -37,8 +37,3 @@ jobs:
           name: remark-lint-report
           path: remark-lint-report.json
 
-      - name: Run multiple commands
-        run: |
-          echo "hello world - CI2"
-          echo "this is a second line"
-          echo "and a third line"
